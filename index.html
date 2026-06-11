@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Beauty | موقع مستحضرات تجميل</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Glow Beauty</a>
+      <nav class="site-nav">
+        <a href="index.html" data-i18n="navHome">الرئيسية</a>
+        <a href="products.html" data-i18n="navProducts">المنتجات</a>
+        <a href="about.html" data-i18n="navAbout">عنّا</a>
+        <a href="contact.html" data-i18n="navContact">تواصل</a>
+      </nav>
+      <div class="lang-selector">
+        <button type="button" class="lang-btn active" data-lang="ar">AR</button>
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow" data-i18n="feature2Title">جمالك الحقيقي</span>
+        <h1 data-i18n="heroTitle">اكتشفي إشراقة بشرتك الطبيعية</h1>
+        <p data-i18n="heroDesc">مستحضرات تجميل طبيعية وآمنة مع تركيبات مبتكرة تمنحك إطلالة مشرقة في كل يوم.</p>
+        <a class="btn btn-primary" href="products.html" data-i18n="buttonShop">تصفحي المنتجات</a>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/hero-illustration.svg" alt="Glow Beauty illustration">
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature-card">
+        <h2 data-i18n="feature1Title">مكونات طبيعية</h2>
+        <p data-i18n="feature1Text">تركيبات صديقة للبشرة تعتمد على الزيوت النباتية والفيتامينات المغذية.</p>
+      </article>
+      <article class="feature-card">
+        <h2 data-i18n="feature2Title">خالٍ من التجارب</h2>
+        <p data-i18n="feature2Text">منتجاتنا لا تُختبر على الحيوانات ونستخدم عبوات صديقة للبيئة.</p>
+      </article>
+      <article class="feature-card">
+        <h2 data-i18n="feature3Title">جمالك الحقيقي</h2>
+        <p data-i18n="feature3Text">منتجات متوازنة تمنحك إشراقة طبيعية وراحة طول اليوم.</p>
+      </article>
+    </section>
+
+    <section class="products container" id="products">
+      <div class="section-title">
+        <h2 data-i18n="productsTitle">منتجاتنا المميزة</h2>
+        <p data-i18n="productsDesc">اختاري من بين مجموعة عناية شاملة للبشرة والجسم والشفاه لتنعمي بمظهر نضر وجميل.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image">
+            <img src="assets/serum.svg" alt="Rose Glow Serum">
+          </div>
+          <h3 data-i18n="product1Title">سيروم روز جلو</h3>
+          <p data-i18n="product1Text">فيتامين C وزيت الورد لترطيب فوري وبشرة أكثر تألقاً.</p>
+          <p class="price">120 درهم</p>
+          <a class="btn btn-secondary" href="contact.html" data-i18n="buttonOrder">اطلبي الآن</a>
+        </article>
+        <article class="product-card">
+          <div class="product-image">
+            <img src="assets/cream.svg" alt="Night Care Cream">
+          </div>
+          <h3 data-i18n="product2Title">كريم العناية الليلية</h3>
+          <p data-i18n="product2Text">يزيد نعومة البشرة ويعيد الحيوية أثناء النوم.</p>
+          <p class="price">135 درهم</p>
+          <a class="btn btn-secondary" href="contact.html" data-i18n="buttonOrder">اطلبي الآن</a>
+        </article>
+        <article class="product-card">
+          <div class="product-image">
+            <img src="assets/lip-balm.svg" alt="Silky Lip Balm">
+          </div>
+          <h3 data-i18n="product3Title">بلسم الشفاه الحريري</h3>
+          <p data-i18n="product3Text">ترطيب يدوم مع لمسة خفيفة من اللمعان الطبيعي.</p>
+          <p class="price">75 درهم</p>
+          <a class="btn btn-secondary" href="contact.html" data-i18n="buttonOrder">اطلبي الآن</a>
+        </article>
+      </div>
+      <div style="text-align:center; margin-top: 32px;">
+        <a class="btn btn-secondary" href="products.html" data-i18n="buttonFullCollection">عرض المجموعة الكاملة</a>
+      </div>
+    </section>
+
+    <section class="about container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 data-i18n="aboutTitle">عن Glow Beauty</h2>
+          <p data-i18n="aboutText1">نحن نعمل على تقديم تجربة تجميل بسيطة وأنيقة، مع كل منتج تم تصميمه للفت الانتباه إلى جمالك الطبيعي.</p>
+          <p data-i18n="aboutText2">تجمع تشكيلتنا بين الترطيب، الحماية، والإشراقة مع احترام بشرتك وبيئتك.</p>
+        </div>
+        <div class="about-cards">
+          <article class="about-card">
+            <h3 data-i18n="aboutCard1Title">تركيبات فعالة</h3>
+            <p data-i18n="aboutCard1Text">مراقبة الجودة تبدأ من اختيار المكونات وتنتهي بتجربة الاستخدام الفاخرة.</p>
+          </article>
+          <article class="about-card">
+            <h3 data-i18n="aboutCard2Title">نهج مستدام</h3>
+            <p data-i18n="aboutCard2Text">عبوات قابلة لإعادة التدوير ومكونات عقلانية تناسب الروتين اليومي.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials container">
+      <div class="section-title">
+        <h2 data-i18n="testimonialsTitle">آراء الزبائن</h2>
+        <p data-i18n="testimonialsDesc">قصص نجاح حقيقية من نساء يحتفظن ببشرتهنّ صحية ومتوهجة مع Glow Beauty.</p>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <h3 data-i18n="testimonial1Name">سارة</h3>
+          <blockquote data-i18n="testimonial1Text">«بشرتي أصبحت أنقى وناعمة، والروائح رائعة جداً.»</blockquote>
+        </article>
+        <article class="testimonial-card">
+          <h3 data-i18n="testimonial2Name">ليلى</h3>
+          <blockquote data-i18n="testimonial2Text">«أحببت تجربة الاستخدام وسرعة الشحن. طريقتهم في التعبئة أنيقة جداً.»</blockquote>
+        </article>
+        <article class="testimonial-card">
+          <h3 data-i18n="testimonial3Name">هدى</h3>
+          <blockquote data-i18n="testimonial3Text">«المنتجات تمنحني شعوراً مميزاً بالجمال الطبيعي دون ثقل على البشرة.»</blockquote>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container newsletter-card">
+        <h2 data-i18n="newsletterTitle">اشتركي في النشرة الشهرية</h2>
+        <p data-i18n="newsletterText">احصلي على أحدث العروض وأفكار العناية بالبشرة مباشرة في بريدك الإلكتروني.</p>
+        <form class="newsletter-form">
+          <input type="email" data-i18n-placeholder="newsletterPlaceholder" placeholder="بريدك الإلكتروني" required>
+          <button type="submit" data-i18n="buttonSubscribe">اشتركي الآن</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerText">© 2026 Glow Beauty. كل الحقوق محفوظة.</p>
+      <div class="footer-links">
+        <a href="products.html" data-i18n="navProducts">المنتجات</a>
+        <a href="about.html" data-i18n="navAbout">عنّا</a>
+        <a href="contact.html" data-i18n="navContact">تواصل</a>
+      </div>
+    </div>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>
